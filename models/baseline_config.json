@@ -1,0 +1,7 @@
+{
+    "selection_metric": "F1-score",
+    "full_best_model": "Random Forest",
+    "basic_best_model": "XGBoost",
+    "cv_folds": 5,
+    "random_state": 42
+}

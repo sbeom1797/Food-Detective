@@ -1,0 +1,14 @@
+﻿food_group,Samples,Full_Accuracy,Basic_Accuracy
+Beef Products,140,1.0,1.0
+Cereal Grains and Pasta,30,1.0,1.0
+Dairy and Egg Products,30,0.7666666666666667,0.4666666666666667
+Finfish and Shellfish Products,46,0.9782608695652174,0.9347826086956522
+Fruits and Fruit Juices,72,1.0,1.0
+"Lamb, Veal, and Game Products",62,1.0,1.0
+Legumes and Legume Products,65,1.0,0.8615384615384616
+Nut and Seed Products,22,1.0,1.0
+Pork Products,62,1.0,1.0
+Poultry Products,14,1.0,1.0
+Sausages and Luncheon Meats,22,0.9545454545454546,0.8181818181818182
+Spices and Herbs,6,0.5,0.6666666666666666
+Vegetables and Vegetable Products,177,0.9943502824858758,1.0

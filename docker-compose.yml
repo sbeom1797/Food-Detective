@@ -1,0 +1,193 @@
+
+# ==================================================
+# FOOD DETECTIVE - Docker Compose
+# ==================================================
+
+name: food-detective
+
+services:
+
+  # ================================================
+  # 1. FastAPI Backend
+  # ================================================
+
+  backend:
+
+    image: food-detective:1.0.0
+
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: food-detective-backend
+
+    restart: unless-stopped
+
+    init: true
+
+    ports:
+      - "127.0.0.1:8001:8000"
+
+    environment:
+
+      GEMINI_API_KEY: "${GEMINI_API_KEY:-}"
+
+      GEMINI_MODEL: "${GEMINI_MODEL:?GEMINI_MODEL is required}"
+
+      FOOD_SAFETY_API_KEY: "${FOOD_SAFETY_API_KEY:-}"
+
+      WEBHOOK_SECRET: "${WEBHOOK_SECRET:?WEBHOOK_SECRET is required}"
+
+      FOOD_DETECTIVE_DATABASE_PATH: /app/data/runtime/food_detective.sqlite3
+
+      FOOD_DETECTIVE_RATE_LIMIT_ENABLED: "true"
+
+      FOOD_DETECTIVE_LEGACY_WEBHOOK_ENABLED: "false"
+
+      PYTHONUTF8: "1"
+
+      PYTHONIOENCODING: UTF-8
+
+      ANONYMIZED_TELEMETRY: "False"
+
+      HF_HUB_OFFLINE: "1"
+
+      TRANSFORMERS_OFFLINE: "1"
+
+    volumes:
+
+      - food_detective_runtime:/app/data/runtime
+
+    command:
+      - python
+      - -m
+      - uvicorn
+      - backend.main:app
+      - --host
+      - "0.0.0.0"
+      - --port
+      - "8000"
+      - --workers
+      - "1"
+      - --no-proxy-headers
+
+    healthcheck:
+
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=5).read()"
+
+      interval: 30s
+
+      timeout: 10s
+
+      retries: 5
+
+      start_period: 60s
+
+    security_opt:
+      - no-new-privileges:true
+
+    cap_drop:
+      - ALL
+
+    networks:
+      - food_detective_network
+
+
+  # ================================================
+  # 2. Streamlit Frontend
+  # ================================================
+
+  frontend:
+
+    image: food-detective:1.0.0
+
+    pull_policy: never
+
+    container_name: food-detective-frontend
+
+    restart: unless-stopped
+
+    init: true
+
+    depends_on:
+
+      backend:
+        condition: service_healthy
+
+    ports:
+      - "127.0.0.1:8502:8501"
+
+    environment:
+
+      FOOD_DETECTIVE_API_URL: http://backend:8000
+
+      PYTHONUTF8: "1"
+
+      PYTHONIOENCODING: UTF-8
+
+      STREAMLIT_BROWSER_GATHER_USAGE_STATS: "false"
+
+    command:
+      - python
+      - -m
+      - streamlit
+      - run
+      - frontend/app.py
+      - --server.address=0.0.0.0
+      - --server.port=8501
+      - --server.headless=true
+      - --server.maxUploadSize=10
+      - --browser.gatherUsageStats=false
+
+    healthcheck:
+
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8501/_stcore/health', timeout=5).read()"
+
+      interval: 30s
+
+      timeout: 10s
+
+      retries: 5
+
+      start_period: 60s
+
+    security_opt:
+      - no-new-privileges:true
+
+    cap_drop:
+      - ALL
+
+    networks:
+      - food_detective_network
+
+
+# ==================================================
+# 3. Persistent Storage
+# ==================================================
+
+volumes:
+
+  food_detective_runtime:
+
+    name: food_detective_runtime
+
+
+# ==================================================
+# 4. Internal Network
+# ==================================================
+
+networks:
+
+  food_detective_network:
+
+    name: food_detective_network
+
+    driver: bridge

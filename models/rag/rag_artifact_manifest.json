@@ -1,0 +1,30 @@
+{
+    "models/rag/rag_deployment_config.json": {
+        "size_bytes": 1633,
+        "sha256": "4ec52e13fdca14da7342e95dd3a7fb224a8e1737a468f80d680d2b716a11dacb"
+    },
+    "models/rag/rag_metadata.json": {
+        "size_bytes": 5953,
+        "sha256": "22973d0cf7c65392f3a8ad6381271fd38df59bd4a3577d27ad9b14e8ad1eab17"
+    },
+    "models/rag/system_prompt.txt": {
+        "size_bytes": 2730,
+        "sha256": "4c0cec2bce3747683e74276184bfccbb5f07c5e6080e681016f43a187859e93a"
+    },
+    "documents/food_knowledge/original_documents.jsonl": {
+        "size_bytes": 14210313,
+        "sha256": "d8cc83b449a70c5fc99b29c73c727fb947ed4ae5f9cb293febc7a882244757bb"
+    },
+    "documents/food_knowledge/knowledge_documents.jsonl": {
+        "size_bytes": 26027760,
+        "sha256": "94097a99448d02aacc94f9ec41b7e6459e43e754d38e5996e1983ec41ba993c0"
+    },
+    "models/embedding/final_retriever_metadata.json": {
+        "size_bytes": 3718,
+        "sha256": "b6a70f4046247de965024e43e6773cb9df8d12bbeb831de4d40961e37ba2efac"
+    },
+    "data/processed/rag/generation/evaluation/frozen_generation_config.json": {
+        "size_bytes": 1326,
+        "sha256": "8f31fbd04ca1d77f3db5070284395246c08ad0c9e1e6dbe25511c86c6628fc6f"
+    }
+}

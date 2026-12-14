@@ -1,0 +1,285 @@
+﻿===========================================================================
+FOOD DETECTIVE - VECTOR RETRIEVAL INSPECTION
+===========================================================================
+
+[Embedding Model Files]
+models\embedding\final_retriever_metadata.json 3718
+models\embedding\local_embedding_metadata.json 2276
+models\embedding\multilingual-e5-small\config.json 787
+models\embedding\multilingual-e5-small\config_sentence_transformers.json 295
+models\embedding\multilingual-e5-small\model.safetensors 470637416
+models\embedding\multilingual-e5-small\modules.json 432
+models\embedding\multilingual-e5-small\README.md 516022
+models\embedding\multilingual-e5-small\sentence_bert_config.json 250
+models\embedding\multilingual-e5-small\tokenizer.json 17082735
+models\embedding\multilingual-e5-small\tokenizer_config.json 425
+models\embedding\multilingual-e5-small\1_Pooling\config.json 94
+models\embedding\multilingual-e5-small\2_Normalize\config.json 100
+
+[Chroma Database Paths]
+vectorstore\food_knowledge\chroma.sqlite3
+Size: 1716224
+vectorstore\food_knowledge_local\chroma.sqlite3
+Size: 134189056
+
+[Vector Configuration Files]
+
+===========================================================================
+models\embedding\final_retriever_metadata.json
+===========================================================================
+{
+    "selected_method": "BM25 Expanded",
+    "selection_dataset": "development",
+    "evaluation_mode": "provisional",
+    "selection_metric": "ndcg_at_5",
+    "development_questions": 26,
+    "development_ndcg_at_5": 0.7591250059406202,
+    "development_recall_at_5": 0.8076923076923077,
+    "development_precision_at_5": 0.18461538461538465,
+    "development_mrr_at_5": 0.7480769230769231,
+    "development_hit_at_5": 0.8076923076923077,
+    "mean_latency_ms": 2.5701115395909606,
+    "p95_latency_ms": 5.295424998621456,
+    "embedding_model": "intfloat/multilingual-e5-small",
+    "knowledge_sha256": "94097a99448d02aacc94f9ec41b7e6459e43e754d38e5996e1983ec41ba993c0",
+    "model_signature": "6b5be7fe048f5a3810e2c819fdbb0b84993afccaa98755fec044c76844ad312b",
+    "development_sha256": "fc10057e71a59569d3e69e0c97439c459817a5ccdac163308ecf9c4f861dca26",
+    "test_sha256": "4721e3f7949d5e74b89062242cce1f83e0c1479f6d40025cb8534614d7b48c98",
+    "candidate_depth": 40,
+    "deployment_top_k": 5,
+    "human_review_completed": false,
+    "test_evaluation_completed": true,
+    "selected_at": "2026-12-14T00:32:52.160934+09:00",
+    "retrieval_notebook_sha256": "810fa53cf3373779fe0d1814266b2b4ede296a052097bd42bbaca6abf0060069",
+    "retrieval_config_signatures": {
+        "retrieval_experiment_config.json": "ee0e986a81146de1205e2a174752d091b769ca9bf306fd1d539e79041ac97217",
+        "retrieval_v2_config.json": "34f9eb9c144f44ffda4de93dfd8dae02fc11c5c510445f02d92d95f76142d4af",
+        "retrieval_v3_config.json": "d7119e0bfd35b7628d5b4ad9c8f4e08190307b8982b29469419985531492b507"
+    },
+    "project": "FOOD DETECTIVE",
+    "test_questions": 70,
+    "test_answerable_questions": 63,
+    "test_unanswerable_questions": 7,
+    "test_metrics": {
+        "hit_at_k": 0.8095238095238095,
+        "precision_at_k": 0.2222222222222222,
+        "recall_at_k": 0.7611466238917219,
+        "mrr_at_k": 0.7518518518518519,
+        "ndcg_at_k": 0.750039736321733,
+        "mean_latency_ms": 2.517468253721572,
+        "p95_latency_ms": 7.173639995744451
+    },
+    "baseline_test_metrics": {
+        "hit_at_k": 0.746031746031746,
+        "precision_at_k": 0.17777777777777778,
+        "recall_at_k": 0.6729612072749327,
+        "mrr_at_k": 0.6248677248677249,
+        "ndcg_at_k": 0.6160435648569521,
+        "mean_latency_ms": 41.4061000005209,
+        "p95_latency_ms": 62.02796000143279
+    },
+    "bootstrap_ndcg_difference": {
+        "observed_difference": 0.1339961714647809,
+        "ci_95_lower": 0.04605632660392733,
+        "ci_95_upper": 0.22450247012796262,
+        "repeats": 10000
+    },
+    "complete_evidence_questions": 46,
+    "partial_evidence_questions": 5,
+    "failed_questions": 12,
+    "deployment_retrieval": {
+        "method": "BM25 Expanded",
+        "query_expansion": true,
+        "metadata_routing": true,
+        "bm25_k1": 1.5,
+        "bm25_b": 0.75,
+        "candidate_depth": 40,
+        "top_k": 5,
+        "parent_document_retrieval": true,
+        "query_embedding_required": false
+    },
+    "rag_generation_evaluation_completed": false,
+    "limitations": [
+        "Automatically generated relevance judgments.",
+        "Human review has not been completed.",
+        "Evaluation questions contain exact USDA food names.",
+        "Recall is constrained by the requested top-k.",
+        "Retrieval methods have different candidate budgets.",
+        "Model metadata retrieval showed development failures.",
+        "Latency measured in a local CPU environment.",
+        "No guarantee of food safety or allergen identification."
+    ],
+    "evaluated_at": "2026-12-14T00:39:06.981140+09:00"
+}
+
+===========================================================================
+models\embedding\local_embedding_metadata.json
+===========================================================================
+{
+    "project": "FOOD DETECTIVE",
+    "model": "intfloat/multilingual-e5-small",
+    "model_path": "models/embedding/multilingual-e5-small",
+    "model_signature": "6b5be7fe048f5a3810e2c819fdbb0b84993afccaa98755fec044c76844ad312b",
+    "embedding_dimension": 384,
+    "max_sequence_length": 512,
+    "maximum_observed_tokens": 396,
+    "overflow_documents": 0,
+    "device": "cpu",
+    "cpu_threads": 8,
+    "embedding_batch_size": 16,
+    "storage_batch_size": 128,
+    "precision": "float32",
+    "normalize_embeddings": true,
+    "document_prefix": "passage: ",
+    "query_prefix": "query: ",
+    "distance_metric": "cosine",
+    "collection_name": "food_knowledge_e5_v1",
+    "vectorstore_path": "vectorstore/food_knowledge_local",
+    "knowledge_sha256": "94097a99448d02aacc94f9ec41b7e6459e43e754d38e5996e1983ec41ba993c0",
+    "total_documents": 22006,
+    "stored_documents": 22006,
+    "embedding_completed": true,
+    "vectorstore_completed": true,
+    "integrity_validation": "PASS",
+    "retrieval_evaluation_completed": false,
+    "xpu_compatible": false,
+    "cpu_xpu_consistency": "not_evaluated",
+    "xpu_failure_reason": "Level Zero UR_RESULT_ERROR_OUT_OF_RESOURCES",
+    "performance": {
+        "logged_documents": 22006.0,
+        "unique_stored_documents": 22006.0,
+        "embedding_minutes": 24.361851521667994,
+        "validation_storage_minutes": 0.8825123933350066,
+        "total_logged_minutes": 25.244363915003003,
+        "embedding_documents_per_second": 15.054958624161053,
+        "end_to_end_documents_per_second": 14.528655501147059,
+        "benchmark_documents_per_second": 15.931211550956045
+    },
+    "versions": {
+        "torch": "2.15.0+xpu",
+        "transformers": "5.27.1",
+        "sentence_transformers": "6.3.0",
+        "chromadb": "1.5.9",
+        "langchain_core": "1.9.4"
+    },
+    "limitations": [
+        "Retrieval quality has not yet been evaluated on the full corpus.",
+        "Cosine similarity is not a calibrated probability.",
+        "Knowledge is limited to existing project data.",
+        "USDA records dominate the corpus.",
+        "Gemini generation remains subject to API rate limits."
+    ],
+    "created_at": "2026-12-13T23:57:02.079783+09:00"
+}
+
+===========================================================================
+models\embedding\multilingual-e5-small\1_Pooling\config.json
+===========================================================================
+{
+    "embedding_dimension": 384,
+    "pooling_mode": "mean",
+    "include_prompt": true
+}
+
+===========================================================================
+models\embedding\multilingual-e5-small\2_Normalize\config.json
+===========================================================================
+{
+    "module_input_name": "sentence_embedding",
+    "module_output_name": "sentence_embedding"
+}
+
+===========================================================================
+models\embedding\multilingual-e5-small\config.json
+===========================================================================
+{
+  "add_cross_attention": false,
+  "architectures": [
+    "BertModel"
+  ],
+  "attention_probs_dropout_prob": 0.1,
+  "bos_token_id": null,
+  "classifier_dropout": null,
+  "dtype": "float32",
+  "eos_token_id": null,
+  "hidden_act": "gelu",
+  "hidden_dropout_prob": 0.1,
+  "hidden_size": 384,
+  "initializer_range": 0.02,
+  "intermediate_size": 1536,
+  "is_decoder": false,
+  "layer_norm_eps": 1e-12,
+  "max_position_embeddings": 512,
+  "model_type": "bert",
+  "num_attention_heads": 12,
+  "num_hidden_layers": 12,
+  "pad_token_id": 0,
+  "position_embedding_type": "absolute",
+  "tie_word_embeddings": true,
+  "tokenizer_class": "XLMRobertaTokenizer",
+  "transformers_version": "5.27.1",
+  "type_vocab_size": 2,
+  "use_cache": false,
+  "vocab_size": 250037
+}
+
+
+===========================================================================
+models\embedding\multilingual-e5-small\config_sentence_transformers.json
+===========================================================================
+{
+  "__version__": {
+    "pytorch": "2.15.0+xpu",
+    "sentence_transformers": "6.3.0",
+    "transformers": "5.27.1"
+  },
+  "default_prompt_name": null,
+  "model_type": "SentenceTransformer",
+  "prompts": {
+    "document": "",
+    "query": ""
+  },
+  "similarity_fn_name": "cosine"
+}
+
+===========================================================================
+models\embedding\multilingual-e5-small\modules.json
+===========================================================================
+[
+  {
+    "idx": 0,
+    "name": "0",
+    "path": "",
+    "type": "sentence_transformers.base.modules.transformer.Transformer"
+  },
+  {
+    "idx": 1,
+    "name": "1",
+    "path": "1_Pooling",
+    "type": "sentence_transformers.sentence_transformer.modules.pooling.Pooling"
+  },
+  {
+    "idx": 2,
+    "name": "2",
+    "path": "2_Normalize",
+    "type": "sentence_transformers.base.modules.normalize.Normalize"
+  }
+]
+
+===========================================================================
+models\embedding\multilingual-e5-small\sentence_bert_config.json
+===========================================================================
+{
+    "transformer_task": "feature-extraction",
+    "modality_config": {
+        "text": {
+            "method": "forward",
+            "method_output_name": "last_hidden_state"
+        }
+    },
+    "module_output_name": "token_embeddings"
+}
+
+===========================================================================
+models\embedding\multilingual-e5-small\tokenizer.json
+===========================================================================

@@ -1,0 +1,79 @@
+
+# ==================================================
+# FOOD DETECTIVE - Docker Ignore
+# ==================================================
+
+
+# 1. Git
+.git/
+.gitignore
+
+
+# 2. Environment and Secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+**/secrets.toml
+**/*.pem
+**/*.key
+
+
+# 3. Local Python Environment
+.venv/
+venv/
+env/
+
+
+# 4. Python Cache
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+
+
+# 5. IDE and Operating System
+.vscode/
+.idea/
+**/.DS_Store
+**/Thumbs.db
+
+
+# 6. Training and Development
+notebooks/
+training/
+tests/
+**/.ipynb_checkpoints/
+
+
+# 7. Raw Training Dataset
+data/raw/
+
+
+# 8. Runtime Data and User Privacy
+data/runtime/
+
+
+# 9. Training Checkpoints
+models/food101/checkpoints/
+
+
+# 10. Unused ML Candidate Models
+models/candidates/
+
+
+# 11. Temporary Files
+**/*.tmp
+**/*.temp
+**/*.bak
+**/*.log
+
+
+# 12. Build Outputs
+build/
+dist/
+**/*.egg-info/

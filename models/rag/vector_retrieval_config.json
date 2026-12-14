@@ -1,0 +1,26 @@
+
+{
+    "project": "FOOD DETECTIVE",
+    "version": "1.0.0",
+    "retriever": "Dense Vector",
+    "embedding_model": "intfloat/multilingual-e5-small",
+    "local_model_path": "models/embedding/multilingual-e5-small",
+    "vectorstore_path": "vectorstore/food_knowledge_local",
+    "collection_name": "food_knowledge_e5_v1",
+    "embedding_dimension": 384,
+    "distance_metric": "cosine",
+    "max_sequence_length": 512,
+    "query_prefix": "query: ",
+    "document_prefix": "passage: ",
+    "normalize_embeddings": true,
+    "model_signature": "6b5be7fe048f5a3810e2c819fdbb0b84993afccaa98755fec044c76844ad312b",
+    "knowledge_sha256": "94097a99448d02aacc94f9ec41b7e6459e43e754d38e5996e1983ec41ba993c0",
+    "device": "cpu",
+    "top_k": 5,
+    "candidate_depth": 40,
+    "query_expansion": false,
+    "metadata_routing": false,
+    "parent_document_retrieval": true,
+    "create_collection_if_not_exists": false,
+    "allow_model_download": false
+}

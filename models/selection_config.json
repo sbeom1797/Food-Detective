@@ -1,0 +1,37 @@
+{
+    "full": {
+        "model": "Random Forest",
+        "features": [
+            "energy",
+            "protein",
+            "fat",
+            "carbohydrate",
+            "water",
+            "ash",
+            "sodium",
+            "iron",
+            "calcium",
+            "potassium",
+            "saturated_fat",
+            "cholesterol",
+            "vitamin_c",
+            "fiber",
+            "vitamin_b12"
+        ],
+        "filename": "best_full_model.joblib",
+        "selection_reason": "Highest cross-validation F1-score"
+    },
+    "basic": {
+        "model": "Logistic Regression",
+        "features": [
+            "energy",
+            "protein",
+            "fat",
+            "carbohydrate",
+            "sodium"
+        ],
+        "filename": "best_basic_model.joblib",
+        "selection_reason": "Food-group robustness and interpretability"
+    },
+    "random_state": 42
+}

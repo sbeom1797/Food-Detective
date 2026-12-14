@@ -1,0 +1,49 @@
+{
+    "project": "FOOD DETECTIVE",
+    "version": "2.0",
+    "llm": {
+        "provider": "Google",
+        "model": "gemini-3.5-flash-lite",
+        "api_key_env": "GEMINI_API_KEY",
+        "max_output_tokens": 2048,
+        "timeout_seconds": 60,
+        "max_retries": 0
+    },
+    "retrieval": {
+        "method": "BM25 Expanded",
+        "top_k": 5,
+        "candidate_depth": 40,
+        "bm25_k1": 1.5,
+        "bm25_b": 0.75,
+        "query_expansion": true,
+        "metadata_routing": true,
+        "parent_document_retrieval": true
+    },
+    "knowledge": {
+        "parent_documents": 7153,
+        "child_chunks": 22006,
+        "knowledge_sha256": "94097a99448d02aacc94f9ec41b7e6459e43e754d38e5996e1983ec41ba993c0",
+        "original_documents_path": "documents\\food_knowledge\\original_documents.jsonl",
+        "knowledge_documents_path": "documents\\food_knowledge\\knowledge_documents.jsonl"
+    },
+    "context": {
+        "max_context_characters": 16000,
+        "max_question_characters": 2000
+    },
+    "response": {
+        "validator": "citation_validator_v3",
+        "renderer": "citation_renderer_v2",
+        "allow_missing_inline_citation": true,
+        "reject_unknown_citations": true,
+        "reject_conflicting_citations": true,
+        "require_citations_for_answers": true,
+        "allow_abstention": true
+    },
+    "embedding_experiment": {
+        "model": "intfloat/multilingual-e5-small",
+        "dimension": 384,
+        "stored_documents": 22006,
+        "vectorstore": "ChromaDB",
+        "required_for_default_retrieval": false
+    }
+}

@@ -1,0 +1,63 @@
+
+# ==================================================
+# FOOD DETECTIVE
+# Linux CPU Runtime Dependencies
+# Python 3.13
+# ==================================================
+
+
+# 1. Scientific Computing
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+pyarrow==26.0.1
+
+
+# 2. Machine Learning
+scikit-learn==1.10.0
+xgboost==3.4.1
+joblib==1.6.0
+
+
+# 3. Computer Vision
+ultralytics==8.4.236
+Pillow==13.0.0
+pi-heif==1.4.0
+
+
+# 4. FastAPI Backend
+fastapi==0.168.0
+uvicorn==0.56.0
+pydantic==2.14.4
+python-multipart==0.0.34
+python-dotenv==1.2.4
+
+
+# 5. Streamlit Frontend
+streamlit==1.68.0
+plotly==7.2.0
+
+
+# 6. HTTP Communication
+requests==2.34.2
+httpx==0.29.0
+
+
+# 7. LangChain and Gemini
+langchain==1.6.0
+langchain-core==1.9.4
+langchain-google-genai==4.6.0
+
+
+# 8. Retrieval and Vector Database
+langchain-chroma==1.2.0
+chromadb==1.5.9
+sentence-transformers==6.3.0
+
+
+# 9. PyTorch and Torchvision
+# Installed separately from the official CPU index
+# inside the Dockerfile.
+#
+# torch==2.15.0
+# torchvision==0.29.2

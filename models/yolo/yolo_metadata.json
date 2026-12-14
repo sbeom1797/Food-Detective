@@ -1,0 +1,57 @@
+{
+    "project": "FOOD DETECTIVE",
+    "model": "YOLOv8n",
+    "task": "Food-related Object Detection",
+    "training_method": "Pretrained model inference only",
+    "pretrained_dataset": "COCO",
+    "experiment_dataset": "Food-101",
+    "experiment_images": 80,
+    "parameters": 3157200,
+    "model_size_mib": 6.246372222900391,
+    "model_sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+    "supported_food_images": 40,
+    "unsupported_food_images": 40,
+    "expected_class_detection_rate": 0.825,
+    "total_detected_objects": 262,
+    "robustness_detection_rates": {
+        "original": 0.825,
+        "blur_mild": 0.75,
+        "blur_strong": 0.2,
+        "dark": 0.9,
+        "bright": 0.825,
+        "low_resolution": 0.725,
+        "occlusion_10": 0.7,
+        "occlusion_25": 0.625
+    },
+    "cpu_benchmark": {
+        "device": "cpu",
+        "samples": 50,
+        "cpu_threads": 8,
+        "mean_latency_ms": 75.61831600032747,
+        "median_latency_ms": 72.4391999974614,
+        "p95_latency_ms": 109.73631499437032,
+        "min_latency_ms": 39.76660000625998,
+        "max_latency_ms": 149.29929999925662,
+        "std_latency_ms": 20.063745228358812,
+        "images_per_second": 13.224309306169546
+    },
+    "deployment_config": "yolo_config.json",
+    "ground_truth_evaluation": {
+        "completed": false,
+        "map50": null,
+        "map50_95": null,
+        "reason": "Food-101 has no ground-truth bounding boxes"
+    },
+    "limitations": [
+        "Only 10 COCO food classes are supported.",
+        "Detection scores are not calibrated probabilities.",
+        "Image-level detection rate is not object recall.",
+        "Detected box count is not guaranteed object count.",
+        "Strong blur reduces detection performance.",
+        "Occlusion may produce fragmented detections.",
+        "Synthetic composites do not represent all real scenes.",
+        "Internet image testing was not performed.",
+        "Thresholds are provisional, not optimized using ground truth."
+    ],
+    "created_at": "2026-12-13T22:08:08.530277+09:00"
+}

@@ -1,0 +1,63 @@
+{
+    "method": "Temperature Scaling",
+    "model_sha256": "1411f50437b4b57810f35b5d29d202d565d411bee3213add6f1f25c6106d933c",
+    "temperature": 1.4375257488184854,
+    "fitted_on": "validation",
+    "calibration_samples": 15148,
+    "deployment_threshold": 0.61,
+    "threshold_selection": "Maximum validation coverage subject to target selective accuracy",
+    "target_selective_accuracy": 0.9,
+    "minimum_accepted_samples": 500,
+    "top_k": 3,
+    "validation_before": {
+        "temperature": 1.0,
+        "accuracy": 0.7084763665170319,
+        "macro_f1": 0.708028053228894,
+        "mean_confidence": 0.7938680168596496,
+        "confidence_accuracy_gap": 0.08539165034261764,
+        "ece": 0.08539165034261759,
+        "mce": 0.15905477948329627,
+        "nll": 1.2287483793906557,
+        "brier_score": 0.406079498083259
+    },
+    "validation_after": {
+        "temperature": 1.4375257488184854,
+        "accuracy": 0.7084763665170319,
+        "macro_f1": 0.708028053228894,
+        "mean_confidence": 0.6979424547874867,
+        "confidence_accuracy_gap": -0.010533911729545209,
+        "ece": 0.01749365574406171,
+        "mce": 0.06256026015134075,
+        "nll": 1.1293225630980956,
+        "brier_score": 0.39443984653265046
+    },
+    "test_before": {
+        "temperature": 1.0,
+        "accuracy": 0.7540594059405941,
+        "macro_f1": 0.7530196112848919,
+        "mean_confidence": 0.8223044566663525,
+        "confidence_accuracy_gap": 0.06824505072575848,
+        "ece": 0.06923995274804798,
+        "mce": 0.14663293051875015,
+        "nll": 0.9653061726340737,
+        "brier_score": 0.3486902258832221
+    },
+    "test_after": {
+        "temperature": 1.4375257488184854,
+        "accuracy": 0.7540594059405941,
+        "macro_f1": 0.7530196112848919,
+        "mean_confidence": 0.7323428773652153,
+        "confidence_accuracy_gap": -0.021716528575378757,
+        "ece": 0.02360774411471915,
+        "mce": 0.09423241047123819,
+        "nll": 0.9098757394134476,
+        "brier_score": 0.3411895313299142
+    },
+    "limitations": [
+        "Calibration was fitted on the model-selection validation set.",
+        "Calibration does not guarantee individual prediction correctness.",
+        "Confidence thresholding is not an OOD detector.",
+        "Grad-CAM is a qualitative explanation method.",
+        "Test results were not used for parameter optimization."
+    ]
+}

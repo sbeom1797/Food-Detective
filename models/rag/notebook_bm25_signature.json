@@ -1,0 +1,12 @@
+{
+    "k1": 1.5,
+    "b": 0.75,
+    "average_length": 146.16554260253906,
+    "document_lengths": "5e5a08149392f442e02cc0d90591d8d5c2280a196b99e3240771c6b641e9fdcb",
+    "vocabulary": "e58fc764281772f813600e186afd146bc500a397692b403bdceba4e94a6fe63c",
+    "matrix_data": "3081a8c386bc14ebc8941f0640d067c6d7278fec8298cf0407cef3c6e8fb4a5d",
+    "matrix_indices": "c9c62acbb0320080c3201a4dd48aeddb53cf8274bc4a606bbd7a95024296008e",
+    "matrix_indptr": "aca884d70dca46d4c83764fc53c0ad9ce6469fec8a2758e4aa7ebf99da5a0956",
+    "idf": "632fdb8678225991de61aec8670f97b6a82828cc4190556f43ffd74e3d13e0bf",
+    "length_normalization": "1f8c00ec0e89650b4f5ecad150742d29109264a7ded88e372e60145cddea09fc"
+}

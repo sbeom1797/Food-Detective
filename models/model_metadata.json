@@ -1,0 +1,96 @@
+{
+    "project": "FOOD DETECTIVE",
+    "task": "Binary Food Group Classification",
+    "dataset": "USDA Food Database",
+    "train_samples": 2989,
+    "test_samples": 748,
+    "class_mapping": {
+        "0": "Plant-based",
+        "1": "Animal-based"
+    },
+    "models": {
+        "full": {
+            "model": "Random Forest",
+            "features": [
+                "energy",
+                "protein",
+                "fat",
+                "carbohydrate",
+                "water",
+                "ash",
+                "sodium",
+                "iron",
+                "calcium",
+                "potassium",
+                "saturated_fat",
+                "cholesterol",
+                "vitamin_c",
+                "fiber",
+                "vitamin_b12"
+            ],
+            "filename": "best_full_model.joblib",
+            "selection_reason": "Highest cross-validation F1-score"
+        },
+        "basic": {
+            "model": "Logistic Regression",
+            "features": [
+                "energy",
+                "protein",
+                "fat",
+                "carbohydrate",
+                "sodium"
+            ],
+            "filename": "best_basic_model.joblib",
+            "selection_reason": "Food-group robustness and interpretability"
+        },
+        "random_state": 42
+    },
+    "test_metrics": [
+        {
+            "Mode": "Full",
+            "Model": "Random Forest",
+            "Accuracy": 0.982620320855615,
+            "Precision": 0.9892183288409704,
+            "Recall": 0.976063829787234,
+            "F1-score": 0.9825970548862115,
+            "AUROC": 0.9991778197208877,
+            "PR-AUC": 0.9991982045933689,
+            "Average_Precision": 0.999199257746921,
+            "TN": 368,
+            "FP": 4,
+            "FN": 9,
+            "TP": 367,
+            "Error_Count": 13
+        },
+        {
+            "Mode": "Basic",
+            "Model": "Logistic Regression",
+            "Accuracy": 0.9545454545454546,
+            "Precision": 0.9697802197802198,
+            "Recall": 0.9388297872340425,
+            "F1-score": 0.9540540540540541,
+            "AUROC": 0.9886753603294441,
+            "PR-AUC": 0.9910029465293375,
+            "Average_Precision": 0.9910133280835192,
+            "TN": 361,
+            "FP": 11,
+            "FN": 23,
+            "TP": 353,
+            "Error_Count": 34
+        }
+    ],
+    "environment": {
+        "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+        "scikit_learn": "1.10.0",
+        "pandas": "3.1.2",
+        "numpy": "2.5.5",
+        "joblib": "1.6.0"
+    },
+    "limitations": [
+        "Labels are derived from USDA food groups.",
+        "Mixed foods may not be reliably classified.",
+        "Unseen food groups may reduce performance.",
+        "Predictions cannot certify vegan or allergen status.",
+        "Predicted probabilities are not calibrated."
+    ]
+}

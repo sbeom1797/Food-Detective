@@ -1,0 +1,152 @@
+{
+    "project": "FOOD DETECTIVE",
+    "task": "Retrieval-Augmented Generation",
+    "retriever": "BM25 Expanded",
+    "gemini_model": "gemini-3.5-flash-lite",
+    "evaluation_mode": "provisional",
+    "evaluation_dataset": {
+        "development_questions": 29,
+        "development_retrieval_questions": 26,
+        "pilot_generation_questions": 7,
+        "test_questions": 70,
+        "test_answerable_questions": 63,
+        "test_unanswerable_questions": 7
+    },
+    "retrieval_test_metrics": {
+        "hit_at_k": 0.8095238095238095,
+        "precision_at_k": 0.2222222222222222,
+        "recall_at_k": 0.7611466238917219,
+        "mrr_at_k": 0.7518518518518519,
+        "ndcg_at_k": 0.750039736321733,
+        "mean_latency_ms": 2.517468253721572,
+        "p95_latency_ms": 7.173639995744451
+    },
+    "retrieval_baseline_metrics": {
+        "hit_at_k": 0.746031746031746,
+        "precision_at_k": 0.17777777777777778,
+        "recall_at_k": 0.6729612072749327,
+        "mrr_at_k": 0.6248677248677249,
+        "ndcg_at_k": 0.6160435648569521,
+        "mean_latency_ms": 41.4061000005209,
+        "p95_latency_ms": 62.02796000143279
+    },
+    "retrieval_bootstrap": {
+        "observed_difference": 0.1339961714647809,
+        "ci_95_lower": 0.04605632660392733,
+        "ci_95_upper": 0.22450247012796262,
+        "repeats": 10000
+    },
+    "generation_comparison": [
+        {
+            "version": "Original",
+            "questions": 70,
+            "response_success_rate": 0.8714285714285714,
+            "structural_validation_rate": 0.8714285714285714,
+            "answerable_response_rate": 0.6666666666666666,
+            "answerable_abstention_rate": 0.20634920634920634,
+            "unanswerable_abstention_rate": 0.8571428571428571,
+            "citation_precision_conditional": 0.9642857142857143,
+            "citation_recall_conditional": 0.7173134055486997,
+            "citation_recall_end_to_end": 0.626225988971087,
+            "complete_citation_evidence_rate": 0.6031746031746031,
+            "mean_original_latency_ms": 1073.1042142853507,
+            "p95_original_latency_ms": 1383.7669249987812,
+            "total_known_tokens": 265101
+        },
+        {
+            "version": "Improved",
+            "questions": 70,
+            "response_success_rate": 1.0,
+            "structural_validation_rate": 1.0,
+            "answerable_response_rate": 0.7936507936507936,
+            "answerable_abstention_rate": 0.20634920634920634,
+            "unanswerable_abstention_rate": 0.8571428571428571,
+            "citation_precision_conditional": 0.97,
+            "citation_recall_conditional": 0.753210115955214,
+            "citation_recall_end_to_end": 0.753210115955214,
+            "complete_citation_evidence_rate": 0.7301587301587301,
+            "mean_original_latency_ms": 1073.1042142853507,
+            "p95_original_latency_ms": 1383.7669249987812,
+            "total_known_tokens": 265101
+        }
+    ],
+    "evidence_retention": [
+        {
+            "stage": "retrieval_recall",
+            "mean_recall": 0.7611466238917219,
+            "loss_pp": 0.0
+        },
+        {
+            "stage": "context_recall",
+            "mean_recall": 0.7611466238917219,
+            "loss_pp": -0.0
+        },
+        {
+            "stage": "citation_recall",
+            "mean_recall": 0.753210115955214,
+            "loss_pp": 0.7936507936507908
+        }
+    ],
+    "response_outcomes": [
+        {
+            "outcome": "Complete Reference Citation",
+            "questions": 46,
+            "ratio": 0.6571428571428571
+        },
+        {
+            "outcome": "Reference Retrieval Miss",
+            "questions": 12,
+            "ratio": 0.17142857142857143
+        },
+        {
+            "outcome": "Expected Abstention",
+            "questions": 6,
+            "ratio": 0.08571428571428572
+        },
+        {
+            "outcome": "Partial Reference Citation",
+            "questions": 4,
+            "ratio": 0.05714285714285714
+        },
+        {
+            "outcome": "Abstention Despite Evidence",
+            "questions": 1,
+            "ratio": 0.014285714285714285
+        },
+        {
+            "outcome": "Unanswerable Response Review",
+            "questions": 1,
+            "ratio": 0.014285714285714285
+        }
+    ],
+    "human_review": {
+        "total_questions": 70,
+        "reviewed_questions": 0,
+        "review_completion_rate": 0.0,
+        "answer_correctness_evaluated": 0,
+        "answer_correctness_normalized": null,
+        "faithfulness_evaluated": 0,
+        "faithfulness_normalized": null,
+        "citation_correctness_evaluated": 0,
+        "citation_correctness_normalized": null,
+        "hallucination_evaluated": 0,
+        "hallucination_rate": null,
+        "human_review_completed": false
+    },
+    "generation_config_sha256": "8f31fbd04ca1d77f3db5070284395246c08ad0c9e1e6dbe25511c86c6628fc6f",
+    "automatic_evaluation_completed": true,
+    "improved_validator_evaluation_type": "post_hoc_offline_revalidation",
+    "independent_live_validation_v3_completed": false,
+    "limitations": [
+        "Automatically generated evaluation questions and relevance judgments.",
+        "Human review remains incomplete unless explicitly recorded.",
+        "Weak retrieval performance for some project model metadata questions.",
+        "Top-k limits retrieval completeness.",
+        "Citation validity does not guarantee factual correctness.",
+        "Improved validator was designed after observing initial test responses.",
+        "Food recall records represent a collected snapshot.",
+        "No guarantee of food safety, ingredient composition or allergen absence.",
+        "Gemini API availability and quota limitations."
+    ],
+    "created_at": "2026-12-14T01:56:09.638774+09:00"
+}

@@ -1,0 +1,66 @@
+﻿Mode,Model,Food_Group,Samples,Accuracy
+Full,Random Forest,Beef Products,478,1.0
+Full,Random Forest,Cereal Grains and Pasta,153,0.9934640522875817
+Full,Random Forest,Dairy and Egg Products,77,0.1038961038961039
+Full,Random Forest,Finfish and Shellfish Products,209,0.9904306220095693
+Full,Random Forest,Fruits and Fruit Juices,256,1.0
+Full,Random Forest,"Lamb, Veal, and Game Products",283,0.9858657243816255
+Full,Random Forest,Legumes and Legume Products,300,0.9233333333333333
+Full,Random Forest,Nut and Seed Products,106,1.0
+Full,Random Forest,Pork Products,266,1.0
+Full,Random Forest,Poultry Products,102,1.0
+Full,Random Forest,Sausages and Luncheon Meats,89,1.0
+Full,Random Forest,Spices and Herbs,35,0.3142857142857143
+Full,Random Forest,Vegetables and Vegetable Products,635,1.0
+Full,XGBoost,Beef Products,478,1.0
+Full,XGBoost,Cereal Grains and Pasta,153,0.9738562091503268
+Full,XGBoost,Dairy and Egg Products,77,0.1038961038961039
+Full,XGBoost,Finfish and Shellfish Products,209,0.9952153110047847
+Full,XGBoost,Fruits and Fruit Juices,256,0.98828125
+Full,XGBoost,"Lamb, Veal, and Game Products",283,1.0
+Full,XGBoost,Legumes and Legume Products,300,0.9366666666666666
+Full,XGBoost,Nut and Seed Products,106,1.0
+Full,XGBoost,Pork Products,266,1.0
+Full,XGBoost,Poultry Products,102,1.0
+Full,XGBoost,Sausages and Luncheon Meats,89,1.0
+Full,XGBoost,Spices and Herbs,35,0.3142857142857143
+Full,XGBoost,Vegetables and Vegetable Products,635,0.9952755905511811
+Basic,Logistic Regression,Beef Products,478,1.0
+Basic,Logistic Regression,Cereal Grains and Pasta,153,0.9934640522875817
+Basic,Logistic Regression,Dairy and Egg Products,77,0.38961038961038963
+Basic,Logistic Regression,Finfish and Shellfish Products,209,0.9473684210526315
+Basic,Logistic Regression,Fruits and Fruit Juices,256,1.0
+Basic,Logistic Regression,"Lamb, Veal, and Game Products",283,1.0
+Basic,Logistic Regression,Legumes and Legume Products,300,0.78
+Basic,Logistic Regression,Nut and Seed Products,106,1.0
+Basic,Logistic Regression,Pork Products,266,1.0
+Basic,Logistic Regression,Poultry Products,102,0.9901960784313726
+Basic,Logistic Regression,Sausages and Luncheon Meats,89,0.9550561797752809
+Basic,Logistic Regression,Spices and Herbs,35,0.42857142857142855
+Basic,Logistic Regression,Vegetables and Vegetable Products,635,0.9968503937007874
+Basic,Random Forest,Beef Products,478,0.997907949790795
+Basic,Random Forest,Cereal Grains and Pasta,153,1.0
+Basic,Random Forest,Dairy and Egg Products,77,0.3116883116883117
+Basic,Random Forest,Finfish and Shellfish Products,209,0.8803827751196173
+Basic,Random Forest,Fruits and Fruit Juices,256,1.0
+Basic,Random Forest,"Lamb, Veal, and Game Products",283,0.9964664310954063
+Basic,Random Forest,Legumes and Legume Products,300,0.72
+Basic,Random Forest,Nut and Seed Products,106,1.0
+Basic,Random Forest,Pork Products,266,1.0
+Basic,Random Forest,Poultry Products,102,0.9509803921568627
+Basic,Random Forest,Sausages and Luncheon Meats,89,0.8202247191011236
+Basic,Random Forest,Spices and Herbs,35,0.42857142857142855
+Basic,Random Forest,Vegetables and Vegetable Products,635,0.9716535433070866
+Basic,XGBoost,Beef Products,478,1.0
+Basic,XGBoost,Cereal Grains and Pasta,153,1.0
+Basic,XGBoost,Dairy and Egg Products,77,0.2727272727272727
+Basic,XGBoost,Finfish and Shellfish Products,209,0.8995215311004785
+Basic,XGBoost,Fruits and Fruit Juices,256,1.0
+Basic,XGBoost,"Lamb, Veal, and Game Products",283,0.9964664310954063
+Basic,XGBoost,Legumes and Legume Products,300,0.6966666666666667
+Basic,XGBoost,Nut and Seed Products,106,0.9811320754716981
+Basic,XGBoost,Pork Products,266,1.0
+Basic,XGBoost,Poultry Products,102,0.9313725490196079
+Basic,XGBoost,Sausages and Luncheon Meats,89,0.797752808988764
+Basic,XGBoost,Spices and Herbs,35,0.4
+Basic,XGBoost,Vegetables and Vegetable Products,635,0.9811023622047244
