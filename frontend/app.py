@@ -102,7 +102,7 @@ st.title(
 )
 
 st.subheader(
-    "AI 식품 미스터리 조사국"
+    "AI 식품 정보 분석 및 조사 서비스"
 )
 
 st.markdown(
